@@ -1,0 +1,14 @@
+# Set the default behavior to automatically normalize line endings
+* text=auto eol=lf
+
+# Specify files that should keep CRLF line endings
+*.{cmd,[cC][mM][dD]} text eol=crlf
+*.{bat,[bB][aA][tT]} text eol=crlf
+
+# Force .gitattributes and .gitignore to use LF
+.gitattributes text eol=lf
+.gitignore text eol=lf
+
+# Binary files should not be modified
+*.{png,jpg,jpeg,gif,ico,svg,woff,woff2,ttf,eot,otf} binary
+*.{pdf,zip,7z,rar,tar,gz,bz2,xz} binary
